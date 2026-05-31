@@ -7,7 +7,7 @@ later). Ships with structured logging, live per-node stats, benchmarks, and a
 sanitizer-backed CI matrix.
 
 > Status: **Phase 0 complete** (scaffold). See [`plan.md`](plan.md) for the
-> full roadmap and [`CLAUDE.md`](CLAUDE.md) for build rules.
+
 
 ## Architecture
 
