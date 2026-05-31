@@ -1,0 +1,18 @@
+# Build output
+/build/
+/cmake-build-*/
+compile_commands.json
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+.cache/
+
+# OS
+.DS_Store
+
+# Sanitizer / profiling artifacts
+*.log
+core
+*.prof
