@@ -6,7 +6,6 @@ channels** (in-process now, POSIX shared-memory rings for cross-process edges
 later). Ships with structured logging, live per-node stats, benchmarks, and a
 sanitizer-backed CI matrix.
 
-> Status: **Phase 0 complete** (scaffold). See [`plan.md`](plan.md) for the
 
 
 ## Architecture
