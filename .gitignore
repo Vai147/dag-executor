@@ -12,6 +12,10 @@ compile_commands.json
 # OS
 .DS_Store
 
+# Local-only project docs (kept out of the repo by request)
+CLAUDE.md
+plan.md
+
 # Sanitizer / profiling artifacts
 *.log
 core
